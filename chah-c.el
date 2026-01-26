@@ -19,6 +19,10 @@
 	     '("chah-base"
 	       (c-basic-offset . 3)
 	       ))
+(c-add-style "chah-cxx-comments"
+	     '("chah-base"
+	       (comment-start . "// ")
+	       (comment-end . "")))
 
 ;;;###autoload
 (defun chah-c-style ()
@@ -32,6 +36,8 @@
      ((or (string-match "/mpu/" bfn)
 	  (string-match "/dtacq-ioproc/" bfn))
       (c-set-style "chah-base"))
+     ((or (string-match "/rtdn-ioproc/" bfn))
+      (c-set-style "chah-cxx-comments"))
      ((or (string-match "/mastu/" bfn)
 	  (string-match "/nullpcs/" bfn))
       (c-set-style "chah-pcs"))
