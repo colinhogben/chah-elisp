@@ -34,6 +34,8 @@
       (setq tab-width 4)
       (setq indent-tabs-mode t))
      ((or (string-match "/mpu/" bfn)
+	  (string-match "/rtvc/" bfn)
+	  (string-match "/advgas/" bfn)
 	  (string-match "/dtacq-ioproc/" bfn))
       (c-set-style "chah-base"))
      ((or (string-match "/rtdn-ioproc/" bfn))
