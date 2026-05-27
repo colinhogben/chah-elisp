@@ -1,7 +1,7 @@
 (let ((autofile (or (getenv "AUTOFILE") "ch-auto.el")))
   (cond
    ((fboundp 'loaddefs-generate)
-    (loaddefs-generate "." autofile))
+    (loaddefs-generate "." autofile nil nil t t))
    ((fboundp 'make-directory-autoloads)
     (make-directory-autoloads "." autofile))
    ((fboundp 'update-directory-autoloads)
