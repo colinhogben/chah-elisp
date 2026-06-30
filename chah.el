@@ -84,6 +84,7 @@
   (define-key ctl-x-map [return] 'find-shell)
   (define-key ctl-x-map "\C-M" 'find-shell)
   (define-key ctl-x-map "I" 'insert-source)
+  (define-key ctl-x-map "\"" 'fencepost)
 
   (eval-after-load "vc" '(define-key vc-prefix-map "$" 'ediff-revision))
 
