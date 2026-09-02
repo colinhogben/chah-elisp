@@ -47,7 +47,7 @@
   (global-set-key [(shift f7)] 'search-forward-new)
   (global-set-key [f8] 'comment-block)
   (global-set-key [(shift f8)] 'font-lock-mode)
-  (global-set-key [f9] 'advertised-undo)
+  (global-set-key [f9] 'undo)
   (global-set-key [f10] 'kill-whole-line)
   (global-set-key [(shift f11)] 'manual-entry)
   (global-set-key [(shift SunF36)] 'manual-entry)
