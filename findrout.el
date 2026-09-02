@@ -1,5 +1,7 @@
+;;---------------------------------------------*- lexical-binding: t; -*-
 ;;; Pinched from mjn
 ;;; F601 chah	Added default routine
+;;-----------------------------------------------------------------------
 
 ;;;###autoload
 (defun find-routine-or-line (dest)

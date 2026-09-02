@@ -1,5 +1,7 @@
+;;---------------------------------------------*- lexical-binding: t; -*-
 ;; fencepost
 ;; Insert markdown code section delimited by fenceposts
+;;-----------------------------------------------------------------------
 
 ;;;###autoload
 (defun fencepost (lang start end)

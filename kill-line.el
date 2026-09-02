@@ -1,7 +1,8 @@
+;;---------------------------------------------*- lexical-binding: t; -*-
 ;; kill-whole-line
 ;; Delete the whole of the current line, regardless of whether or not it
 ;; contains text, and including the terminating newline.
-;;
+;;-----------------------------------------------------------------------
 
 ;;;###autoload
 (defun kill-whole-line (&optional arg)

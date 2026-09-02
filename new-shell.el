@@ -1,6 +1,8 @@
+;;---------------------------------------------*- lexical-binding: t; -*-
 ;; Make a new shell buffer with a name optionally supplied by the user.
 ;; Allows you easily to have more than one shell.
 ;; chah@jet.uk  11 May 1993
+;;-----------------------------------------------------------------------
 
 (require 'shell)
 

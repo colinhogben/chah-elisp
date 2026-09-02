@@ -1,3 +1,6 @@
+;;---------------------------------------------*- lexical-binding: t; -*-
+;; Insert predefined code block
+;;-----------------------------------------------------------------------
 (defvar insert-source-directory nil
   "Directory containing files used by \\[insert-source]")
 ;; N.B. source-directory indicates where emacs was built.

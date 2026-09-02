@@ -1,3 +1,6 @@
+;;-------------------------------------------*- lexical-binding: nil; -*-
+;; Generate autoloads
+;;-----------------------------------------------------------------------
 (let ((autofile (or (getenv "AUTOFILE") "ch-auto.el")))
   (cond
    ((fboundp 'loaddefs-generate)

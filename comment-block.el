@@ -1,6 +1,6 @@
-;;
+;;---------------------------------------------*- lexical-binding: t; -*-
 ;; make a comment block, ornamented according to major mode
-;;
+;;-----------------------------------------------------------------------
 
 ;;;###autoload
 (defvar comment-block-tokens nil

@@ -1,4 +1,6 @@
+;;---------------------------------------------*- lexical-binding: t; -*-
 ;; Non-incremental searches
+;;-----------------------------------------------------------------------
 
 (defvar search-last-string nil)
 (defvar search-last-regexp nil)
