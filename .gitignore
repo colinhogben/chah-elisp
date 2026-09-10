@@ -1,4 +1,5 @@
 ch-auto.el
-chah-ftp.el
+chah-personal.el
+chah-site.el
 *.elc
 *~
